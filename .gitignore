@@ -1,0 +1,36 @@
+
+# Dependencies
+node_modules/
+
+# Private SSL Certificates and Keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Environment / Secret Files
+.env
+.env.*
+!.env.example
+
+# Debug and Runtime Logs
+*.log
+ZET-debug.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Build / Temporary Files
+dist/
+build/
+coverage/
+.tmp/
+temp/
